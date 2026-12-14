@@ -106,45 +106,6 @@ I architect cross-platform mobile systems, harden Linux environments at the kern
 
 ---
 
-## `> ls -la ~/projects`
-
-<table>
-<tr>
-<td width="50%">
-
-### 🖨️ [Shyne Printers Limited](https://shyneprinters.vercel.app)
-
-```
-TYPE    : Business Web Platform
-STACK   : React · TailwindCSS · Vercel
-STATUS  : DEPLOYED ✓
-```
-
-A clean, responsive digital presence for a printing business — built with conversion-focused layout, service showcasing, and a contact architecture that drives real enquiries. Zero fluff, all function.
-
-[![Live](https://img.shields.io/badge/VISIT_LIVE-00FF66?style=for-the-badge&logo=vercel&logoColor=000000)](https://shyneprinters.vercel.app)
-
-</td>
-<td width="50%">
-
-### 🏥 [eHealth Online Clinic](https://ehealthclinic.vercel.app)
-
-```
-TYPE    : Healthcare Web Platform
-STACK   : React · TailwindCSS · Vercel
-STATUS  : DEPLOYED ✓
-```
-
-A digital health access concept with appointment-focused UX, service listing architecture, and an interface designed for first-time users navigating healthcare online. Designed for trust.
-
-[![Live](https://img.shields.io/badge/VISIT_LIVE-00FF66?style=for-the-badge&logo=vercel&logoColor=000000)](https://ehealthclinic.vercel.app)
-
-</td>
-</tr>
-</table>
-
----
-
 ## `> neofetch --stats`
 
 <div align="center">
